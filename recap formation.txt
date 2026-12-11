@@ -50,3 +50,8 @@ test.describe('test suite 1', () => {...}) = suite de test ou regroupement des t
 
     // find by exact text match
     page.locator(':text-is("Using the Grid")')
+
+
+===== site de test 
+
+https://playground.bondaracademy.com/pages/iot-dashboard
